@@ -6,7 +6,7 @@ Dieses GitHub-Profil dient als mein wachsendes **Bewerbungs-Portfolio**: Über d
 
 ---
 
-#### Aktuelles Hauptprojekt: [DieBestenAutos](https://diebestenautos.de/#home)
+#### Aktuelles Hauptprojekt: [DieBestenAutos.de](https://diebestenautos.de/#home)
 Meine erste vollständig eigenständig konzipierte Web-Applikation – eine **interaktive Fahrzeugvergleichs-Plattform** mit stetig wachsender Fahrzeuganzahl, Details, Duellen, Top 10 Rangliste, Enthusiasten-Modus und vieles mehr. Aktuell mein zentrales Entwicklungsprojekt, an dem ich täglich arbeite und neue Features ausrolle.
 
 **[Live-Demo ansehen](https://diebestenautos.de/#home)** | **[Zum Repository](https://github.com/DevDinges/DieBestenAutos)**
