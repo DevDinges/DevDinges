@@ -2,7 +2,7 @@
 
 Ich bin auf der Suche nach einem **Praxispartner für ein duales Studium im Bereich der Informatik** (alternativ eine Ausbildung als Fachinformatiker für Anwendungsentwicklung) ab **2027** – mit Fokus auf **Full-Stack-Webentwicklung** und **Agentic AI Workflows** - **offen für weitere Fachbereiche**.
 
-Dieses GitHub-Profil dient als mein wachsendes **Bewerbungs-Portfolio**: Über das *The Odin Project*-Curriculum habe ich mir den systematischen Umgang mit Xunbuntu (Oracle VM), WSL2, Bash, HTML, CSS, JavaScript, Git und GitHub angeeignet und kombiniere dieses Fundament nun mit agentengestützter Softwareentwicklung (**Antigravity**, **Gemini 4 Hydrogen / Neon**, strukturierte Harnesses & System- und Agent-Rules), um eigene Web-Applikationen vom Konzept bis zum Deployment umzusetzen.
+Dieses GitHub-Profil dient als mein wachsendes **Bewerbungs-Portfolio**: Über das *The Odin Project*-Curriculum habe ich mir den systematischen Umgang mit Xunbuntu (Oracle VM), WSL2, Bash, HTML, CSS, JavaScript, Git und GitHub angeeignet und kombiniere dieses Fundament nun mit agentengestützter Softwareentwicklung (**Antigravity**, **Gemini 4 Helium / Neon**, strukturierte Harnesses & System- und Agent-Rules), um eigene Web-Applikationen vom Konzept bis zum Deployment umzusetzen.
 
 ---
 
